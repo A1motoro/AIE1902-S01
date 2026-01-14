@@ -11,10 +11,10 @@ MODEL = "glm-4"     # Model name: Zhipu commonly used models - glm-4 (latest ver
 # -------------------------- Terminal Parameter Parsing --------------------------
 def parse_args():
     parser = argparse.ArgumentParser(description="Zhipu LLM API Batch Calling Tool (No Type Field Required)")
-    parser.add_argument("--prompt_json_path", type=str, default="./batch_all_types_no_type_prompts.json", help="Local multi-type Prompt JSON file path (no type field)")
+    parser.add_argument("--prompt_json_path", type=str, default="./API/batch_all_types_prompts.json", help="Local multi-type Prompt JSON file path (no type field)")
     parser.add_argument("--temperature", type=float, default=0.7, help="Model output randomness (0~1)")
     parser.add_argument("--max_tokens", type=int, default=512, help="Model maximum output length")
-    parser.add_argument("--response_save_path", type=str, default="./no_type_batch_response.json", help="Batch response save path")
+    parser.add_argument("--response_save_path", type=str, default="./API/no_type_batch_response.json", help="Batch response save path")
     return parser.parse_args()
 
 # -------------------------- Core Prompt Content Extraction (No Type Field) --------------------------

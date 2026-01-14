@@ -2,7 +2,7 @@ import requests
 import json
 import argparse
 # -------------------------- Key Configuration (Replace with your information) --------------------------
-api = "df9b430b0f8146ce9ef47e089ec77a06.4xsi3uw4ZD09Rzec"  # Your Zhipu API Key, keep it confidential
+api = "7afd5e4b2d034c7bb78f52bcae10a3c4.JQH7MaLmRaVnCLD5"  # Your Zhipu API Key, keep it confidential
 MODEL = "glm-4"     # Model name: Zhipu commonly used models - glm-4 (latest version), glm-3-turbo (lightweight version)
 # ------------------------------------------------------------------------------
 
