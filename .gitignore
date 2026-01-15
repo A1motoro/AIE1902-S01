@@ -4,6 +4,9 @@ __pycache__/
 *$py.class
 *.so
 .Python
+env/
+venv/
+ENV/
 build/
 develop-eggs/
 dist/
@@ -20,11 +23,13 @@ wheels/
 .installed.cfg
 *.egg
 
-# Virtual Environment
-venv/
-ENV/
-env/
-.venv
+# Flask
+instance/
+.webassets-cache
+
+# 环境变量
+.env
+.env.local
 
 # IDE
 .vscode/
@@ -32,15 +37,14 @@ env/
 *.swp
 *.swo
 *~
-.history/
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Project specific
+# 日志
 *.log
-*.csv
-*.json
-!requirements.txt
-!*.json.example
+
+# 数据文件（可选，根据需要调整）
+# *.json
+# *.csv
+
+# 临时文件
+*.tmp
+*.bak

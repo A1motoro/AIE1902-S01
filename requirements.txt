@@ -3,3 +3,8 @@ numpy>=1.24.0
 scikit-learn>=1.3.0
 nltk>=3.8.0
 rouge-chinese>=1.0.3
+
+# Flask Web框架
+flask>=3.0.0
+flask-cors>=4.0.0
+python-dotenv>=1.0.0

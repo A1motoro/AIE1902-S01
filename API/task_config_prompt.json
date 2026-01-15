@@ -1,0 +1,11 @@
+{
+  "task_name": "academic_writing_about_llm_api",
+  "prompt_content": "请撰写一篇关于大模型API在教学场景中应用的学术短文",
+  "model_params": {
+    "temperature": 0.2,
+    "max_tokens": 600,
+    "top_p": 0.9
+  },
+  "output_format": "标题+正文（分2-3个小节）+3个核心关键词总结",
+  "word_count": 300
+}

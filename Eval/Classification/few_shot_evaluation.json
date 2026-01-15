@@ -1,0 +1,134 @@
+{
+    "evaluation_summary": {
+        "total_records": 10,
+        "invalid_records": 0,
+        "valid_evaluation_records": 10,
+        "valid_labels": [
+            "积极",
+            "消极",
+            "中性"
+        ]
+    },
+    "metrics": {
+        "overall_accuracy": 1.0,
+        "classification_report": {
+            "积极": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 4.0
+            },
+            "消极": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 3.0
+            },
+            "中性": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 3.0
+            }
+        },
+        "macro_average": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 10.0
+        },
+        "weighted_average": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "support": 10.0
+        },
+        "confusion_matrix": {
+            "labels": [
+                "积极",
+                "消极",
+                "中性"
+            ],
+            "matrix": [
+                [
+                    4,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    3,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    3
+                ]
+            ]
+        }
+    },
+    "error_records": [],
+    "sample_details": [
+        {
+            "text": "最近尝试了新的呼吸放松法，每次练习后都能感觉情绪平稳了一些",
+            "true_label": "积极",
+            "pred_label": "积极",
+            "is_correct": true
+        },
+        {
+            "text": "最近两周频繁失眠，对任何事情都提不起兴趣，经常莫名想哭",
+            "true_label": "消极",
+            "pred_label": "消极",
+            "is_correct": true
+        },
+        {
+            "text": "心理咨询师建议我每周做3次30分钟的有氧运动，帮助调节情绪",
+            "true_label": "中性",
+            "pred_label": "中性",
+            "is_correct": true
+        },
+        {
+            "text": "经过几次咨询，我的焦虑感明显减轻，开始重新规划自己的生活目标",
+            "true_label": "积极",
+            "pred_label": "积极",
+            "is_correct": true
+        },
+        {
+            "text": "莫名烦躁，不想和任何人社交，总觉得生活没有意义和价值",
+            "true_label": "消极",
+            "pred_label": "消极",
+            "is_correct": true
+        },
+        {
+            "text": "按照咨询师的要求，每天晚上花15分钟写情绪日记，已坚持一周",
+            "true_label": "中性",
+            "pred_label": "中性",
+            "is_correct": true
+        },
+        {
+            "text": "学会了正念冥想的方法，遇到负面情绪时能快速平复下来",
+            "true_label": "积极",
+            "pred_label": "积极",
+            "is_correct": true
+        },
+        {
+            "text": "持续情绪崩溃，工作频频出错，忍不住自我否定和怀疑",
+            "true_label": "消极",
+            "pred_label": "消极",
+            "is_correct": true
+        },
+        {
+            "text": "参加了公司组织的心理健康科普讲座，记录了不少笔记要点",
+            "true_label": "中性",
+            "pred_label": "中性",
+            "is_correct": true
+        },
+        {
+            "text": "和咨询师梳理完近期的压力源，心里一下子轻松了很多",
+            "true_label": "积极",
+            "pred_label": "积极",
+            "is_correct": true
+        }
+    ]
+}

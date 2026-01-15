@@ -1,0 +1,84 @@
+{
+    "evaluation_summary": {
+        "total_records": 10,
+        "invalid_records": 0,
+        "valid_evaluation_records": 10,
+        "score_range": "0-10 (0=无低落，10=极度低落)"
+    },
+    "regression_metrics": {
+        "mean_absolute_error (MAE)": 1.0,
+        "mean_squared_error (MSE)": 1.6,
+        "root_mean_squared_error (RMSE)": 1.2649,
+        "r2_score (R²)": 0.7949,
+        "statistical_info": {
+            "true_score_mean": 4.0,
+            "true_score_std": 2.7928,
+            "pred_score_mean": 4.2,
+            "pred_score_std": 2.358,
+            "sample_count": 10
+        }
+    },
+    "error_records": [],
+    "sample_details": [
+        {
+            "text": "最近尝试了新的呼吸放松法，每次练习后都能感觉情绪平稳了一些",
+            "true_score": 2.0,
+            "pred_score": 3.0,
+            "absolute_error": 1.0
+        },
+        {
+            "text": "最近两周频繁失眠，对任何事情都提不起兴趣，经常莫名想哭",
+            "true_score": 9.0,
+            "pred_score": 7.0,
+            "absolute_error": 2.0
+        },
+        {
+            "text": "心理咨询师建议我每周做3次30分钟的有氧运动，帮助调节情绪",
+            "true_score": 4.0,
+            "pred_score": 3.0,
+            "absolute_error": 1.0
+        },
+        {
+            "text": "经过几次咨询，我的焦虑感明显减轻，开始重新规划自己的生活目标",
+            "true_score": 1.0,
+            "pred_score": 3.0,
+            "absolute_error": 2.0
+        },
+        {
+            "text": "莫名烦躁，不想和任何人社交，总觉得生活没有意义和价值",
+            "true_score": 7.0,
+            "pred_score": 7.0,
+            "absolute_error": 0.0
+        },
+        {
+            "text": "按照咨询师的要求，每天晚上花15分钟写情绪日记，已坚持一周",
+            "true_score": 3.0,
+            "pred_score": 3.0,
+            "absolute_error": 0.0
+        },
+        {
+            "text": "学会了正念冥想的方法，遇到负面情绪时能快速平复下来",
+            "true_score": 2.0,
+            "pred_score": 2.0,
+            "absolute_error": 0.0
+        },
+        {
+            "text": "持续情绪崩溃，工作频频出错，忍不住自我否定和怀疑",
+            "true_score": 8.0,
+            "pred_score": 9.0,
+            "absolute_error": 1.0
+        },
+        {
+            "text": "参加了公司组织的心理健康科普讲座，记录了不少笔记要点",
+            "true_score": 3.0,
+            "pred_score": 2.0,
+            "absolute_error": 1.0
+        },
+        {
+            "text": "和咨询师梳理完近期的压力源，心里一下子轻松了很多",
+            "true_score": 1.0,
+            "pred_score": 3.0,
+            "absolute_error": 2.0
+        }
+    ]
+}

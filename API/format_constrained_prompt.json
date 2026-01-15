@@ -1,0 +1,6 @@
+{
+  "prompt_content": "请整理3个主流大模型API平台的核心信息",
+  "output_format": "严格按照JSON格式输出，字段固定为：platform_name（平台名称）、core_advantage（核心优势，1句话描述）、model_example（代表模型）",
+  "format_constraint": "仅输出JSON数据，不添加任何额外的解释性文字、标点符号或备注",
+  "allow_extra_fields": false
+}

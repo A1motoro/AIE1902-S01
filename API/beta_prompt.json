@@ -1,0 +1,6 @@
+{
+  "task_type": "knowledge_explanation",
+  "scene": "LLM teaching for beginners (college students)",
+  "language": "Chinese",
+  "prompt_content": "请用通俗的语言介绍大模型API调用的3个核心步骤，控制在200字以内"
+}

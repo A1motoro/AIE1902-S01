@@ -1,0 +1,62 @@
+{
+  "batch_tasks": [
+    {
+      "prompt": "请简要说明大模型API调用中max_tokens参数的核心作用"
+    },
+    {
+      "task_type": "knowledge_explanation",
+      "scene": "LLM teaching for beginners (college students)",
+      "language": "Chinese",
+      "prompt_content": "请用通俗的语言介绍大模型API调用的3个核心步骤，控制在200字以内"
+    },
+    {
+      "role_setting": "你是一名资深的大模型技术讲师，擅长用通俗语言解答技术问题，避免复杂术语",
+      "dialog_history": [
+        {
+          "speaker": "user",
+          "content": "什么是LLM API？它的核心作用是什么？"
+        },
+        {
+          "speaker": "assistant",
+          "content": "LLM API是应用程序编程接口，本质是本地代码和大模型后端服务的“通信桥梁”，核心作用是让你不用部署庞大的大模型，只需发送简单请求就能调用模型的生成、分析等能力。"
+        }
+      ],
+      "current_prompt": "请基于上述对话，进一步说明API调用时身份验证的核心方式有哪些，举1-2个实际例子"
+    },
+    {
+      "task_name": "academic_writing_about_llm_api",
+      "prompt_content": "请撰写一篇关于大模型API在教学场景中应用的学术短文",
+      "model_params": {
+        "temperature": 0.2,
+        "max_tokens": 600,
+        "top_p": 0.9
+      },
+      "output_format": "标题+正文（分2-3个小节）+3个核心关键词总结",
+      "word_count": 300
+    },
+    {
+      "task_description": "请对用户提供的心理健康文本进行情感分类，仅输出标签：积极、消极、中性",
+      "examples": [
+        {
+          "input_text": "今天完成了心理咨询，学会了2个情绪调节小技巧，感觉很有收获",
+          "label": "积极"
+        },
+        {
+          "input_text": "最近总是失眠，对工作和生活都提不起兴趣，情绪一直很低落",
+          "label": "消极"
+        },
+        {
+          "input_text": "心理咨询师给了我一份情绪跟踪表，让我坚持记录每日状态",
+          "label": "中性"
+        }
+      ],
+      "to_process_prompt": "最近尝试了新的呼吸放松法，每次练习后都能感觉情绪平稳了一些"
+    },
+    {
+      "prompt_content": "请整理3个主流大模型API平台的核心信息",
+      "output_format": "严格按照JSON格式输出，字段固定为：platform_name（平台名称）、core_advantage（核心优势，1句话描述）、model_example（代表模型）",
+      "format_constraint": "仅输出JSON数据，不添加任何额外的解释性文字、标点符号或备注",
+      "allow_extra_fields": false
+    }
+  ]
+}
